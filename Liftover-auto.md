@@ -2,7 +2,7 @@
 
 Genomic data는 reference genome build에 따라서 genomic position이 달라지게 됩니다.
 
-![Alt text](https://github.com/sanghyeonp/wonlab_share/img/genome_build.png "Reference genome build")  
+![Alt text](https://github.com/sanghyeonp/wonlab_share/raw/master/img/genome_build.png "Reference genome build")  
 *https://en.wikipedia.org/wiki/Reference_genome*
 
 Build에 따라 SNP position이 달라지게 되기 때문에 분석에 사용하는 데이터의 reference genome build를 align 해주는 것은 매우 중요합니다.  
