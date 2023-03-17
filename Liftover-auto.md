@@ -1,5 +1,3 @@
-# LiftoverAuto
-
 Genomic data는 reference genome build에 따라서 genomic position이 달라지게 됩니다.
 
 ![Alt text](https://github.com/sanghyeonp/wonlab_share/raw/master/img/genome_build.png "Reference genome build")  
