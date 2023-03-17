@@ -16,12 +16,13 @@ $ git merge repo-a/master --allow-unrelated-histories
 
 Refer: https://medium.com/altcampus/how-to-merge-two-or-multiple-git-repositories-into-one-9f8a5209913f
 
-## Merge to a separate branch
-Current repository/branch: repo c/master  
-Current repository/new branch: repo c/new_branch
-Repository to merge: repo a  
+## Merge other repository's separate branch to current repository
+Current repository: repo c  
+Current repository and its new branch: new_branch  
+Repository to merge and its branch: repo a, branch123    
 
 ```
+# Assume that I'm in repo c
 # Make and checkout to a new branch
 $ git checkout -b new_branch
 
@@ -34,7 +35,9 @@ $ git remote update
 
 # Merge
 # $ git merge <repo-name>/<their-branch>
-$ git merge repo-c/new_branch
+$ git merge repo-a/branch123 --allow-unrelated-histories
+
+# 그러면 이제 repo c의 new_branch에 repo a의 branch123이 merge된 상태.
 ```
 
 Refer: https://stackoverflow.com/questions/21353656/merge-git-repo-into-branch-of-another-repo

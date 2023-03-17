@@ -9,4 +9,5 @@ Welcome to the wonlab_share wiki!
 
 # In-progress
 - [Metasoft](./Metasoft.md)
+- [SNP in LD batch](./SNP-in-LD-batch.md)
 - [Git commands](./Git-commands.md)
