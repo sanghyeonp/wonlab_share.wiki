@@ -1,0 +1,42 @@
+
+---
+# Merge with other repository
+
+## Merge to the main branch
+Current repository: repo c  
+Repository to merge: repo a  
+```
+# Assume you are currently in repo c
+$ git remote add -f repo-a git@github.com:vaibhavmule/repo-a.git
+
+# Merge the added repository
+# $ git merge <Repository name>/<Branch name> --allow-unrelated-histories
+$ git merge repo-a/master --allow-unrelated-histories
+```
+
+Refer: https://medium.com/altcampus/how-to-merge-two-or-multiple-git-repositories-into-one-9f8a5209913f
+
+## Merge to a separate branch
+Current repository/branch: repo c/master  
+Current repository/new branch: repo c/new_branch
+Repository to merge: repo a  
+
+```
+# Make and checkout to a new branch
+$ git checkout -b new_branch
+
+# Add repository to merge
+# $ git remote add <repo-name> git@github.com:xxx/<repo-name>.git
+$ git remote add repo-a git@github.com:vaibhavmule/repo-a.git
+
+# Fetch from added repository
+$ git remote update
+
+# Merge
+# $ git merge <repo-name>/<their-branch>
+$ git merge repo-c/new_branch
+```
+
+Refer: https://stackoverflow.com/questions/21353656/merge-git-repo-into-branch-of-another-repo
+
+---
