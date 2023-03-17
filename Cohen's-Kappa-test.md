@@ -26,7 +26,7 @@ Cohen's kappa test는 R package *fmsb*의 *Kappa.test*를 활용하였습니다.
 git clone https://github.com/sanghyeonp/wonlab_share.git
 ```
 
-2. `cohen_kappa.R`를 이용하여 Cohen's kappa test 진행하기. (**An absolute path of the script MUST be passed.**)
+2. `/src/cohenkappa/cohen_kappa.R`를 이용하여 Cohen's kappa test 진행하기. (**An absolute path of the script MUST be passed.**)
 ```
 Rscript <Full directory path>/cohen_kappa.R --ref_gwas <GWAS summary statistics 1> \
                     --alt_gwas <GWAS summary statistics 2>
@@ -67,7 +67,7 @@ Rscript <Full directory path>/cohen_kappa.R --ref_gwas <GWAS summary statistics 
 
 ## Example
 
-`/example` 에 있는 예제를 참고하세요.
+`/example/cohenkappa/` 에 있는 예제를 참고하세요.
 
 용량 제한으로 GWAS1과 GWAS2 summary statistics는 subset만 공유드립니다.
 
