@@ -1,1 +1,12 @@
 Welcome to the wonlab_share wiki!
+
+
+# Completed
+- [Cohen's kappa test](./Cohen's-Kappa-test.md)
+- [FUMA result to table](./FUMA-result-to-table.md)
+- [Liftover auto](./Liftover-auto.md)
+- [Multiple comparisons correction](./Multiple-comparisons-correction.md)
+
+# In-progress
+- [Metasoft](./Metasoft.md)
+- [Git commands](./Git-commands.md)
