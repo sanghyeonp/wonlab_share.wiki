@@ -5,7 +5,7 @@
 + [정정!] 이 script로 가능함. 하지만 SFTP 연결을 5개 이상이 되면 자주 느려지면서 멈춤.
 ```
 
-## **설명** -> [NEW README](README_v2.md)
+## **설명** -> [README version 2](#sftp-file-transfer-in-parallel-version-2)
 
 ---
 
