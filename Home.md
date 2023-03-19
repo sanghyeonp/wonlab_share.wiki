@@ -2,7 +2,7 @@ Welcome to the wonlab_share wiki!
 
 
 # Completed
-- [Cohen's kappa test](./Cohen's-Kappa-test.md)
+- [Cohen's kappa test](https://github.com/sanghyeonp/wonlab_share.wiki/raw/Cohen's-Kappa-test.md)
 - [FUMA result to table](./FUMA-result-to-table.md)
 - [Liftover auto](./Liftover-auto.md)
 - [Multiple comparisons correction](./Multiple-comparisons-correction.md)
