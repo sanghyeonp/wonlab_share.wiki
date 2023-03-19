@@ -35,7 +35,7 @@ git clone https://github.com/sanghyeonp/wonlab_share.git
 
 2. `src/sftp_parallel/sftp_parallel.py`를 이용하여 다운로드 진행하기.
 ```
-python3 sftp_parallel.py --username <User name> \
+python3 src/sftp_parallel/sftp_parallel.py --username <User name> \
                         --host <Host URL> \
                         --password <Password> \
                         --remote_dir <Remote server directory path> \
