@@ -6,6 +6,7 @@ Welcome to the wonlab_share wiki!
 - [FUMA result to table](./FUMA-result-to-table.md)
 - [Liftover auto](./Liftover-auto.md)
 - [Multiple comparisons correction](./Multiple-comparisons-correction.md)
+- [SFTP parallel](./SFTP-parallel.md)
 
 # In-progress
 - [Metasoft](./Metasoft.md)
