@@ -14,7 +14,7 @@ Resource:
 
 # Example
 
-Anorexia nervosa  
+Phenotype: Anorexia nervosa  
 Article: https://www.nature.com/articles/s41588-019-0439-2  
 Summary statistics available: https://figshare.com/articles/dataset/an2019/14671980  
 
