@@ -1,4 +1,3 @@
-# MAGMA
 
 Software: https://ctg.cncr.nl/software/magma
 
@@ -39,32 +38,32 @@ Steps:
     - Input:  
         - SNPLOC file: `examples/magma/AN.snp.loc`
             - 3 columns: SNP, Chromosome, Base position
-            <details>
-            <summary>Click to toggle contents of first 5 rows of snp.loc file</summary>
+                <details>
+                <summary>Click to toggle contents of first 5 rows of snp.loc file</summary>
 
-            ```
-            rs62513865      8       101592213
-            rs79643588      8       106973048
-            rs17396518      8       108690829
-            rs983166        8       108681675
-            rs28842593      8       103044620
-            ```
+                ```
+                rs62513865      8       101592213
+                rs79643588      8       106973048
+                rs17396518      8       108690829
+                rs983166        8       108681675
+                rs28842593      8       103044620
+                ```
 
-            </details>
+                </details>
         - GENELOC file: `software/MAGMA/aux_files/NCBI37.3/NCBI37.3.gene.loc`
             - 4 columns: Gene ID, Chromosome, Start site, Stop site, Strand, Gene name
-            <details>
-            <summary>Click to toggle contents of first 5 rows of gene.loc file</summary>
+                <details>
+                <summary>Click to toggle contents of first 5 rows of gene.loc file</summary>
 
-            ```
-            79501   1       69091   70008   +       OR4F5
-            100996442       1       142447  174392  -       LOC100996442
-            729759  1       367659  368597  +       OR4F29
-            81399   1       621096  622034  -       OR4F16
-            148398  1       859993  879961  +       SAMD11
-            ```
+                ```
+                79501   1       69091   70008   +       OR4F5
+                100996442       1       142447  174392  -       LOC100996442
+                729759  1       367659  368597  +       OR4F29
+                81399   1       621096  622034  -       OR4F16
+                148398  1       859993  879961  +       SAMD11
+                ```
 
-            </details>
+                </details>
     - Output:
         - log file: `examples/magma/AN.log`
             <details>
@@ -142,18 +141,18 @@ Steps:
             </details>
         - annot file: `examples/magma/AN.genes.annot`  
         2 + &#945; columns: Gene ID, CHR:StartSite:StopSite, &#945; number of annotated SNPs   
-        <details>
-        <summary>Click to toggle first 5 rows of annot file</summary>
+            <details>
+            <summary>Click to toggle first 5 rows of annot file</summary>
 
-        ```
-        # window_up = 0
-        # window_down = 0
-        148398  1:859993:879961 rs6605067       rs2839
-        26155   1:879583:894679 rs28631199      rs13303056      rs13302957      rs115438739     rs13303206      rs6605067       rs13303010      rs145470050     rs35678314      rs3748597       rs4970376       rs2839  rs4246503 rs3748596       rs4970377       rs4970371       rs13303051      rs13302945    rs3748592       rs4970452       rs6605069       rs41285806      rs4970375       rs3748595       rs10465242      rs3828047rs2340582        rs3828049       rs59986066      rs13303227      .       rs4970445
-        339451  1:895967:901099 rs3935066       rs4970436       rs4970435       rs6677386       rs41285808      rs9697711       rs4970441       rs13303229      rs4970434       rs28393498      rs34612277      rs6605071rs13303351       rs6696971
-        ```
+            ```
+            # window_up = 0
+            # window_down = 0
+            148398  1:859993:879961 rs6605067       rs2839
+            26155   1:879583:894679 rs28631199      rs13303056      rs13302957      rs115438739     rs13303206      rs6605067       rs13303010      rs145470050     rs35678314      rs3748597       rs4970376       rs2839  rs4246503 rs3748596       rs4970377       rs4970371       rs13303051      rs13302945    rs3748592       rs4970452       rs6605069       rs41285806      rs4970375       rs3748595       rs10465242      rs3828047rs2340582        rs3828049       rs59986066      rs13303227      .       rs4970445
+            339451  1:895967:901099 rs3935066       rs4970436       rs4970435       rs6677386       rs41285808      rs9697711       rs4970441       rs13303229      rs4970434       rs28393498      rs34612277      rs6605071rs13303351       rs6696971
+            ```
 
-        </details>
+            </details>
 
 4. Generate PVAL file
     - Script: `examples/magma/03_pval.py`
