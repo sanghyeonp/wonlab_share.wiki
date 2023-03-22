@@ -12,6 +12,14 @@ Resource:
     - (pdf): `software/MAGMA/resources/boulder2021_partiii_posthuma.pdf`
     - practical resources: https://ibg.colorado.edu/cdrom2021/Day10-posthuma/magma_session/
 
+# Gene-set databases
+
+- MSigDB: http://www.gsea-msigdb.org/gsea/index.jsp
+
+# NCBI Entrez gene ID to Gene name
+Use `gene_info.gz` from NCBI (https://ftp.ncbi.nlm.nih.gov/gene/DATA/): File located at `/data1/sanghyeon/wonlab_contribute/combined/software/MAGMA/resources/gene_info.gz`
+
+
 # Example
 
 Phenotype: Anorexia nervosa  
@@ -20,7 +28,10 @@ Summary statistics available: https://figshare.com/articles/dataset/an2019/14671
 
 결과:   
 - Gene-wise analysis with MAGMA prioritized 79 Bonferroni-corrected significant genes, most within the multigenic locus on chromosome 3 (Supplementary Table 11).  
+    - **Example run에서는 총 35 Bonferroni-corrected significant genes**
+    - **Multigenic locus on chromosome 3는 동일하게 확인**
 - MAGMA indicated an association with NCAM1 (Supplementary Table 11), the expression of which increases in response to food restriction in a rodent activity-based anorexia nervosa model.
+    - **NCAM1 gene이 Bonferroni significant한 것 확인**
 
 Steps:  
 1. Download summary statistics and leave only necessary columns
@@ -599,8 +610,4 @@ Boulder Workshop 2021의 MAGMA session에서 제공하는 `tissue_gex.cov` 파�
 
             </details>
 
-
-# Gene-set databases
-
-- MSigDB: http://www.gsea-msigdb.org/gsea/index.jsp
 
