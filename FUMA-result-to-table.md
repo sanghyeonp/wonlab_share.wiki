@@ -53,6 +53,9 @@ python3 /src/fumaresult2table/FUMAresult2table.py --result_dir <FUMA 결과 있�
 - 결과 정리가 되면, 결과 table과 log가 만들어지지만, terminal에서 real-time으로 보고싶으면, 아래 argument를 사용하면 됩니다.  
 `--verbose` : (flag) 결과 정리된 summary 내용을 terminal에서 확인  
 
+- 다른 optional arguments  
+`--max_dis` : (int) Specify maximum distance (in kb) used to map SNP to genes using positional mapping. Default = 10.  
+
 ---
 
 ## Example
