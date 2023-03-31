@@ -12,10 +12,10 @@ Public 데이터를 다루다보면 여러 대용량 파일들을 외부기관�
 
 방법 1: 다운로드 받을 파일들이 directory에 포함되어 있다면  
 
-`get -R`  [참고](#sftp-접속-후-single-directory-transfer-하기-interactively)
+`get -R`  [참고](#https://github.com/sanghyeonp/wonlab_share/wiki/SFTP-multiple-file-download#--sftp-%EC%A0%91%EC%86%8D-%ED%9B%84-single-file-transfer-%ED%95%98%EA%B8%B0-interactively)
 
 방법 2: 다운로드 받을 파일들 이름의 일정한 pattern이 있다면   
-`mget `  [참고](#sftp-접속-후-multiple-file-transfer-하기-interactively)
+`mget `  [참고](#https://github.com/sanghyeonp/wonlab_share/wiki/SFTP-multiple-file-download#--sftp-%EC%A0%91%EC%86%8D-%ED%9B%84-single-directory-transfer-%ED%95%98%EA%B8%B0-interactively)
 
 하지만 위 방법 1과 방법 2로 하다보면 중간에 SFTP 연결이 끊켜서 다시 이어서 진행해야 하는데, `get -R`로는 이미 다운로드 받은 파일들도 다시 다운로드 받게 되고, `get`만 활용하면, 한번에 하나의 파일만 specify 할 수 있고, 그리고 `mget`은 파일 이름들 패턴을 줘야하는 단점들이 있습니다.  
 
