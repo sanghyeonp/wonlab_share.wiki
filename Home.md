@@ -6,7 +6,7 @@ Welcome to the wonlab_share wiki!
 - [FUMA result to table](https://github.com/sanghyeonp/wonlab_share/wiki/FUMA-result-to-table)
 - [Liftover auto](https://github.com/sanghyeonp/wonlab_share/wiki/Liftover-auto)
 - [Multiple comparisons correction](https://github.com/sanghyeonp/wonlab_share/wiki/Multiple-comparisons-correction)
-- [SFTP parallel](https://github.com/sanghyeonp/wonlab_share/wiki/SFTP-parallel)
+- [SFTP multiple file download](https://github.com/sanghyeonp/wonlab_share/wiki/SFTP-multiple-file-download)
 
 # In-progress
 - [Metasoft](https://github.com/sanghyeonp/wonlab_share/wiki/Metasoft)
