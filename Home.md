@@ -5,6 +5,7 @@
 
 ## Mapping
 - [rsID mapping](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping)
+- [rsID mapping using ANNOVAR](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping-ANNOVAR)
 - [Entrez gene ID to gene name mapping](https://github.com/sanghyeonp/wonlab_share/wiki/Entrez-gene-ID-to-gene-name)
 
 ## Analyses
