@@ -2,11 +2,21 @@ Welcome to the wonlab_share wiki!
 
 
 # Completed
-- [Cohen's kappa test](https://github.com/sanghyeonp/wonlab_share/wiki/Cohen's-Kappa-test)
-- [FUMA result to table](https://github.com/sanghyeonp/wonlab_share/wiki/FUMA-result-to-table)
+## GWAS summary statistics preparation
 - [Liftover auto](https://github.com/sanghyeonp/wonlab_share/wiki/Liftover-auto)
+- [rsID mapping](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping)
+
+## Analyses
 - [Multiple comparisons correction](https://github.com/sanghyeonp/wonlab_share/wiki/Multiple-comparisons-correction)
+- [Cohen's kappa test](https://github.com/sanghyeonp/wonlab_share/wiki/Cohen's-Kappa-test)
+
+## FUMA
+- [FUMA result to table](https://github.com/sanghyeonp/wonlab_share/wiki/FUMA-result-to-table)
+
+## File transfer
 - [SFTP multiple file download](https://github.com/sanghyeonp/wonlab_share/wiki/SFTP-multiple-file-download)
+- [FTP](https://github.com/sanghyeonp/wonlab_share/wiki/FTP)
+
 
 # In-progress
 - [Metasoft](https://github.com/sanghyeonp/wonlab_share/wiki/Metasoft)

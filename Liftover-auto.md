@@ -42,6 +42,7 @@ python3 /src/liftover_auto/liftover_auto.py --file <Liftover 수행할 파일> \
 `--build_to` : Genome build number after performing liftover. Choices = [19, 37, 38].
 
 - Input 파일과 관련된 **optional argument**입니다.  
+`--file_compression` : Specify compression type from the following ['zip', 'gzip', 'bz2', 'zstd', 'tar']. Default='infer'.  
 `--delim` : Delimiter used in the input file. Choices = ['tab', 'comma', 'whitespace']. Default = 'tab'.  
 `--snp_col` : Name of the SNP column in the input file. Default = 'SNP'.  
 `--chr_col` : Name of the chromosome column in the input file. Default = 'CHR'.  
