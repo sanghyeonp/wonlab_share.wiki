@@ -33,13 +33,19 @@ python3 /src/mcc/mcc.py --file <file path> \
 `--p_col` :  Name of the P-value column.  
 
 - 아래 arguments들은 input file과 관련된 **optional arguments** 입니다.  
-`--delim` : Input file의 delimiter. Choices = ['tab', 'comma', 'whitespace']. Default = 'tab'.  
+`--delim_in` : Input file의 delimiter. Choices = ['tab', 'comma', 'whitespace']. Default = 'tab'.  
 `--skip_rows` : 처음 몇개 줄을 skip할 건지.  
+
+- 아래 arguments들은 multiple correction과 관련된 **optional arguments** 입니다.  
+`--bonferroni-only`: (flag) Bonferroni-correction만 하겠다.  
+`--fdr-only`: (flag) FDR-correction만 하겠다.
 
 - 아래 arguments들은 output file과 관련된 **optional arguments** 입니다.  
 `--outf` : Name of the output file. Default = mcc.InputFileName.  
 `--outd` : Directory path of the output file. Default = Current working directory.  
+`--delim_out` : Delimiter of the output file. Default = "NA" then identical delimiter as the input file. Choices = ["tab", "comma", "whitespace"].
 `--quoting` : (flag) Specify to quote the data in the output file. Default = False.  
+
 
 - 아래 arguments들은 **optional arguments** 입니다.  
 `--log` : (flag) Save the log. Default = False.  
