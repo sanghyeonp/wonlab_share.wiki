@@ -1,7 +1,5 @@
-Welcome to the wonlab_share wiki!
 
-
-# Completed
+# Ready to roll
 ## GWAS summary statistics preparation
 - [Liftover auto](https://github.com/sanghyeonp/wonlab_share/wiki/Liftover-auto)
 - [rsID mapping](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping)
