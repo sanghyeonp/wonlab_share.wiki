@@ -2,7 +2,10 @@
 # Ready to roll
 ## GWAS summary statistics preparation
 - [Liftover auto](https://github.com/sanghyeonp/wonlab_share/wiki/Liftover-auto)
+
+## Mapping
 - [rsID mapping](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping)
+- [Entrez gene ID to gene name mapping](https://github.com/sanghyeonp/wonlab_share/wiki/Entrez-gene-ID-to-gene-name)
 
 ## Analyses
 - [Multiple comparisons correction](https://github.com/sanghyeonp/wonlab_share/wiki/Multiple-comparisons-correction)
