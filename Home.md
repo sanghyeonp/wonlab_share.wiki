@@ -19,6 +19,8 @@
 - [SFTP multiple file download](https://github.com/sanghyeonp/wonlab_share/wiki/SFTP-multiple-file-download)
 - [FTP](https://github.com/sanghyeonp/wonlab_share/wiki/FTP)
 
+## Tips
+-  [Tips](https://github.com/sanghyeonp/wonlab_share/wiki/Tips)
 
 # In-progress
 - [Metasoft](https://github.com/sanghyeonp/wonlab_share/wiki/Metasoft)
