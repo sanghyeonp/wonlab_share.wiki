@@ -5,7 +5,7 @@
 ---
 
 ### **To-do**
-
+- R script로도 만들어서 똑같은 데이터로 했을 때 어떤게 더 빠른지 비교하기.
 
 ### **Version control**
 *Version 1:*
