@@ -2,6 +2,7 @@
 # Ready to roll
 ## GWAS summary statistics preparation
 - [Liftover auto](https://github.com/sanghyeonp/wonlab_share/wiki/Liftover-auto)
+- [UKB Neale lab](https://github.com/sanghyeonp/wonlab_share/wiki/UKB-GWAS-Neale-lab) : 작성하기
 
 ## Mapping
 - [rsID mapping](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping)
@@ -20,9 +21,10 @@
 - [FTP](https://github.com/sanghyeonp/wonlab_share/wiki/FTP)
 
 ## Tips
--  [Tips](https://github.com/sanghyeonp/wonlab_share/wiki/Tips)
+- [Tips](https://github.com/sanghyeonp/wonlab_share/wiki/Tips)
 
 # In-progress
 - [Metasoft](https://github.com/sanghyeonp/wonlab_share/wiki/Metasoft)
 - [SNP in LD batch](https://github.com/sanghyeonp/wonlab_share/wiki/SNP-in-LD-batch)
 - [Git commands](https://github.com/sanghyeonp/wonlab_share/wiki/Git-commands)
+- [Gene annotation]() : 이거는 `Entrez gene ID to gene name mapping` 이거랑 합쳐서.
