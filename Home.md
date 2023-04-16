@@ -6,8 +6,8 @@
 
 ## Mapping
 - [rsID mapping](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping)
-- [rsID mapping using ANNOVAR](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping-ANNOVAR)
-- [Entrez gene ID to gene name mapping](https://github.com/sanghyeonp/wonlab_share/wiki/Entrez-gene-ID-to-gene-name)
+- [rsID mapping using ANNOVAR](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping-ANNOVAR) : 작성하기
+- [Entrez gene ID to gene name mapping](https://github.com/sanghyeonp/wonlab_share/wiki/Entrez-gene-ID-to-gene-name) : gene annotation으로 업데이트
 
 ## Analyses
 - [Multiple comparisons correction](https://github.com/sanghyeonp/wonlab_share/wiki/Multiple-comparisons-correction)
