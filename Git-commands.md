@@ -43,3 +43,6 @@ $ git merge repo-a/branch123 --allow-unrelated-histories
 Refer: https://stackoverflow.com/questions/21353656/merge-git-repo-into-branch-of-another-repo
 
 ---
+
+# GitHub markdown 꾸미기
+https://velog.io/@seondal/Github-Readme-%EA%BE%B8%EB%AF%B8%EA%B8%B0-%EC%B4%9D%EC%A0%95%EB%A6%AC

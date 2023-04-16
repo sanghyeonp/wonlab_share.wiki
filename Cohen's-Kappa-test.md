@@ -1,3 +1,7 @@
+<img src="https://img.shields.io/badge/R-276DC3?for-the-badge&logo=r&logoColor=white"/>
+
+---
+
 # Cohen's kappa coefficient for effect estimate direction concordance between GWAS
 
 본 repository는 두 GWAS간의 effect direction concordance를 Cohen's kappa test라는 statistical test를 통해 통계적으로 concordant 한지 아닌지를 확인하는 script입니다.

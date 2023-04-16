@@ -1,3 +1,7 @@
+<img src="https://img.shields.io/badge/Python-276DC3?for-the-badge&logo=python&logoColor=white"/>
+
+---
+
 # SNPs in LD
 
 GWAS 분석을 하다보면 두 SNP이 서로 independent한지 genomic distance와 linkage disequilibrium (LD)를 고려하여 확인하곤 합니다.

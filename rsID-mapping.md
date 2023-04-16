@@ -1,3 +1,6 @@
+<img src="https://img.shields.io/badge/Python-276DC3?for-the-badge&logo=python&logoColor=white"/>
+
+---
 
 NCBI dbSNP GRCh37 data download 및 preprocessing은 `/data1/sanghyeon/Projects/MetabolicSyndrome/commonFiles/reference/NCBI_dbsnp`
 
