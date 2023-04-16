@@ -22,7 +22,7 @@
 
 ## Tips
 - [Tips](https://github.com/sanghyeonp/wonlab_share/wiki/Tips)
-- [UK Biobank field extract](https://github.com/sanghyeonp/wonlab_share/wiki/UK-Biobank-field-extract)
+- [UK Biobank field extract](https://github.com/sanghyeonp/wonlab_share/wiki/UK-Biobank-field-extract) : 작성하기
 
 # In-progress
 - [Metasoft](https://github.com/sanghyeonp/wonlab_share/wiki/Metasoft)
