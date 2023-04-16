@@ -70,7 +70,7 @@ Rscript gwas_sumstat_ukb_neale.R --gwas <Neale lab GWAS summary statistics> \
 
 - 아래 arguments들은 **optional arguments** 입니다.  
 `--rename-col` : `--retain-col`에서 specify한 column들의 변경할 이름을 specify 하면 됩니다. `--retain-col`에서 specify한 column의 수 및 순서에 맞춰주세요.  
-`--maf-filter` : MAF filter 할 threshold를 specify 하실 수 있습니다. Default = 0.
+`--maf-filter` : MAF filter 할 threshold를 specify 하실 수 있습니다. Default = 0.  
 `--keep-no-rsid` : (flag) 해당 argument를 사용하면 rsID가 mapping 되지 않은 SNP들을 제외 시키지 않습니다. Default = FALSE.  
 `--keep-duplicates` : (flag) 해당 argument를 사용하면 duplicated된 SNP들을 제외 시키지 않습니다. Default = FALSE.  
 `--keep-na` : (flag) 해당 argument를 사용하면 missing value가 있는 SNP들을 제외 시키지 않습니다. Default = FALSE.  
