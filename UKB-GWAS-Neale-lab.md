@@ -3,3 +3,5 @@
 ---
 
 작성하기
+
+`/data1/sanghyeon/wonlab_contribute/combined/examples/gwas_sumstat`
