@@ -34,7 +34,7 @@ python3 /src/mcc/mcc.py --file <file path> \
 
 - 아래 arguments들은 필수 입니다.  
 `--file` :  Path to the input file.  
-`--p_col` :  Name of the P-value column.  
+`--p_col` :  Name of the P-value column. 여러개 가능.  
 
 - 아래 arguments들은 input file과 관련된 **optional arguments** 입니다.  
 `--delim_in` : Input file의 delimiter. Choices = ['tab', 'comma', 'whitespace']. Default = 'tab'.  
