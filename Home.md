@@ -5,7 +5,7 @@
 - [Neale lab UKB GWAS summary statistics reformat](https://github.com/sanghyeonp/wonlab_share/wiki/UKB-GWAS-Neale-lab)
 
 ## Mapping
-- [rsID mapping using ANNOVAR](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping-ANNOVAR) : 작성하기
+- [rsID mapping using ANNOVAR](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping-ANNOVAR)
 - [NCBI Entrez gene ID to gene symbol mapping](https://github.com/sanghyeonp/wonlab_share/wiki/Entrez-gene-ID-to-gene-name)
 - [Ensembl gene annotation](https://github.com/sanghyeonp/wonlab_share/wiki/Ensembl-gene-annotation)
 
