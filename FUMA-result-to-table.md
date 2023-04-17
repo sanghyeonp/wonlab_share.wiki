@@ -36,29 +36,50 @@ git clone https://github.com/sanghyeonp/wonlab_share.git
 
 2. `/src/fumaresult2table/FUMAresult2table.py`를 이용하여 table 만들기.
 ```
-python3 /src/fumaresult2table/FUMAresult2table.py --result_dir <FUMA 결과 있는 directory> \
-                            --run_all
+python3 /src/fumaresult2table/FUMAresult2table.py \
+                --result-dir <FUMA 결과 있는 directory> \
+                --run-all
 ```
 &nbsp;
 
 <ins>**아래는 현재 구현되어있는 arguments에 대한 설명입니다.**</ins>
 
-- 만약 *Version 1*에 list된 특정 결과만 원하시면, `--run_all` 대신 아래 argument를 선택적으로 사용가능합니다.  
-`--snp_annotation` : (flag) SNP annotation 결과 정리  
-`--snp2gene_mapping` : (flag) SNP-to-gene 결과 정리  
-`--magma_genebased` : (flag) MAGMA gene-based analysis 결과 정리  
-`--magma_geneset` : (flag) MAGMA gene-set analysis 결과 정리  
-`--magma_geneproperty_gtex_specific` : (flag) MAGMA gene-property analysis specific-tissue GTEx v8 결과 정리  
-`--magma_geneproperty_gtex_general` : (flag) MAGMA gene-property analysis general-tissue GTEx v8 결과 정리  
-`--magma_geneproperty_brainspan_age` : (flag) MAGMA gene-property analysis 29 ages BrainSpan 결과 정리  
-`--magma_geneproperty_brainspan_dev` : (flag) MAGMA gene-property analysis 11 developmental stage 결과 정리  
+- 아래는 필수 argument 입니다.  
+`--result-dir` : Path to directory containing result files from FUMA SNP2GENE. List of files needed are as follows:  
+    - annov.txt
+    - ci.txt
+    - eqtl.txt
+    - genes.txt
+    - gwascatalog.txt
+    - leadSNPs.txt
+    - snps.txt  
+
+    If analyses using MAGMA was performed, then  
+    - magma.genes.out
+    - magma.gsa.out
+    - magma_exp_gtex_v8_ts_avg_log2TPM.gsa.out
+    - magma_exp_gtex_v8_ts_general_avg_log2TPM.gsa.out
+    - magma_exp_bs_age_avg_log2RPKM.gsa.out
+    - magma_exp_bs_dev_avg_log2RPKM.gsa.out
+
+&nbsp;
+
+- 만약 *Version 1*에 list된 특정 결과만 원하시면, `--run-all` 대신 아래 argument를 선택적으로 사용가능합니다.  
+`--snp-annotation` : (flag) SNP annotation 결과 정리. Required result files: *leadSNPs.txt, snps.txt, gwascatalog.txt, annov.txt*  
+`--snp2gene-mapping` : (flag) SNP-to-gene 결과 정리. Required result files: *genes.txt, snps.txt, eqtl.txt, ci.txt*  
+`--magma-genebased` : (flag) MAGMA gene-based analysis 결과 정리. Required file: *magma.genes.out*  
+`--magma-geneset` : (flag) MAGMA gene-set analysis 결과 정리. Required file: *magma.gsa.out*  
+`--magma-geneproperty-gtex-specific` : (flag) MAGMA gene-property analysis specific-tissue GTEx v8 결과 정리. Required file: *magma_exp_gtex_v8_ts_avg_log2TPM.gsa.out*  
+`--magma-geneproperty-gtex-general` : (flag) MAGMA gene-property analysis general-tissue GTEx v8 결과 정리. Required file: *magma_exp_gtex_v8_ts_general_avg_log2TPM.gsa.out*  
+`--magma-geneproperty-brainspan-age` : (flag) MAGMA gene-property analysis 29 ages BrainSpan 결과 정리. Required file: *magma_exp_bs_age_avg_log2RPKM.gsa.out*  
+`--magma-geneproperty-brainspan-dev` : (flag) MAGMA gene-property analysis 11 developmental stage 결과 정리. Required file: *magma_exp_bs_dev_avg_log2RPKM.gsa.out*  
 &nbsp;
 
 - 결과 정리가 되면, 결과 table과 log가 만들어지지만, terminal에서 real-time으로 보고싶으면, 아래 argument를 사용하면 됩니다.  
 `--verbose` : (flag) 결과 정리된 summary 내용을 terminal에서 확인  
 
 - 다른 optional arguments  
-`--max_dis` : (int) Specify maximum distance (in kb) used to map SNP to genes using positional mapping. Default = 10.  
+`--max-dis` : (int) Specify maximum distance (in kb) used to map SNP to genes using positional mapping. Default = 10.  
 
 ---
 
