@@ -39,6 +39,8 @@ Rscript <Full directory path>/cohen_kappa.R --ref_gwas <GWAS summary statistics 
 
 <ins>**아래는 현재 구현되어있는 arguments에 대한 설명입니다.**</ins>
 
+## 여기서부터 수정 시작
+
 - 아래 arguments들은 필수 입니다.  
 `--ref_gwas` :  Path to GWAS summary statistics 1.  
 `--alt_gwas` :  Path to GWAS summary statistics 2.  

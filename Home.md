@@ -5,9 +5,9 @@
 - [Neale lab UKB GWAS summary statistics reformat](https://github.com/sanghyeonp/wonlab_share/wiki/UKB-GWAS-Neale-lab)
 
 ## Mapping
-- [rsID mapping](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping)
 - [rsID mapping using ANNOVAR](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping-ANNOVAR) : 작성하기
-- [Entrez gene ID to gene name mapping](https://github.com/sanghyeonp/wonlab_share/wiki/Entrez-gene-ID-to-gene-name) : gene annotation으로 업데이트
+- [NCBI Entrez gene ID to gene symbol mapping](https://github.com/sanghyeonp/wonlab_share/wiki/Entrez-gene-ID-to-gene-name)
+- [Ensembl gene annotation](https://github.com/sanghyeonp/wonlab_share/wiki/Ensembl-gene-annotation)
 
 ## Analyses
 - [Multiple comparisons correction](https://github.com/sanghyeonp/wonlab_share/wiki/Multiple-comparisons-correction)
@@ -28,4 +28,3 @@
 - [Metasoft](https://github.com/sanghyeonp/wonlab_share/wiki/Metasoft)
 - [SNP in LD batch](https://github.com/sanghyeonp/wonlab_share/wiki/SNP-in-LD-batch)
 - [Git commands](https://github.com/sanghyeonp/wonlab_share/wiki/Git-commands)
-- [Gene annotation]() : 이거는 `Entrez gene ID to gene name mapping` 이거랑 합쳐서.
