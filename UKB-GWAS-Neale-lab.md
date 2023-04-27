@@ -66,7 +66,7 @@ Rscript gwas_sumstat_ukb_neale.R --gwas <Neale lab GWAS summary statistics> \
 
 - 아래 argument는 필수 입니다.  
 `--gwas` : Path to the GWAS summary statistics.  
-`--retain-col` : Name of the columns to retain. Options [RSID, CHR, POS, ALT, REF, EAF, MAF, BETA, SE, PVAL, N]. GWAS summary statistics에 있는 option 외의 column들은 해당 column의 이름을 specify 하면 됩니다.  
+`--retain-col` : Name of the columns to retain. Options [RSID, CHR, POS, ALT, REF, EAF, MAF, BETA, SE, PVAL, N, INFO, Z]. GWAS summary statistics에 있는 option 외의 column들은 해당 column의 이름을 specify 하면 됩니다.  
 
 - 아래 arguments들은 **optional arguments** 입니다.  
 `--rename-col` : `--retain-col`에서 specify한 column들의 변경할 이름을 specify 하면 됩니다. `--retain-col`에서 specify한 column의 수 및 순서에 맞춰주세요.  
