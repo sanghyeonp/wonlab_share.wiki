@@ -59,6 +59,8 @@ python3 /src/liftover_auto/liftover_auto.py --file <Liftover 수행할 파일> \
 `--keep-unlifted` : (flag) Specify to retain unlifted SNPs with their base position value as -9. Default = False.  
 
 - 최종 결과 파일들 관련된 **optional argument**입니다.  
+`--chr-col-new` : Specify new column name for chromosome in lifted file. Default='NA'.  
+`--pos-col-new` : Specify new column name for base position in lifted file. Default='NA'.  
 `--outf` : Specify the name of the output file. Default = 'lifted.<file>'.  
 `--outd` : Specify the path to output directory. Default = Current working directory.  
 
