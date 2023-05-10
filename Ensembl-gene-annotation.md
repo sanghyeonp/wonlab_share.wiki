@@ -40,7 +40,6 @@ python3 /src/gene_annotation/Ensembl_gene_annotation.py --file <Input file path>
 `--delim-in`: Delimiter of the input file. Default = "tab". Choices = ["tab", "comma", "whitespace", "formatted"]. Default = tab.  
 `--compression-in` : Specify compression type from the following ['zip', 'gzip', 'bz2', 'zstd', 'tar']. Default='infer'.  
 `--skip-rows` : Specify the number of first lines in the input file to skip. Default = 0.  
-
 `--outf`: Name of output file. Default = geneannot.<Input file name>  
 `--outd` : Directory where the output will be saved. Default = Current working directory.  
 `--delim-out` : Delimiter of the output file. Default = "NA", then identical delimiter as the input file. Choices = ["tab", "comma", "whitespace", "formatted"].  
