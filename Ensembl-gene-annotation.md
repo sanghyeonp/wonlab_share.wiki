@@ -4,7 +4,7 @@
 
 GWAS downstream 분석을 하다가 보면은 (e.g., gene prioritization) gene에 대한 annotation이 필요할 때가 있습니다.  
 여기서 annotation이라 함은 gene의 transcription start site (TSS) 정보, gene의 strand information 등의 정보를 mapping하는 것을 의미합니다.  
-이 script로는 Ensembl gene ID로 정의 되어있는 gene들의 chromosome, TSS, strand information을 mapping할 수 있습니다.
+이 script로는 Ensembl gene ID로 정의 되어있는 gene들의 chromosome, TSS, strand, gene symbol information을 mapping할 수 있습니다.
 
 ---
 
@@ -40,6 +40,7 @@ python3 /src/gene_annotation/Ensembl_gene_annotation.py --file <Input file path>
 `--delim-in`: Delimiter of the input file. Default = "tab". Choices = ["tab", "comma", "whitespace", "formatted"]. Default = tab.  
 `--compression-in` : Specify compression type from the following ['zip', 'gzip', 'bz2', 'zstd', 'tar']. Default='infer'.  
 `--skip-rows` : Specify the number of first lines in the input file to skip. Default = 0.  
+`--genome-build`: Specify genome build. Choices = [37, 38]. Default=37.  
 
 `--outf`: Name of output file. Default = geneannot.<Input file name>  
 `--outd` : Directory where the output will be saved. Default = Current working directory.  
