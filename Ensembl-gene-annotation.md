@@ -48,6 +48,19 @@ python3 /src/gene_annotation/Ensembl_gene_annotation.py --file <Input file path>
 
 ---
 
+## Output
+
+```
+Gene	Probe_Ensembl	gene_symbol	chr_gene	TSS	strand
+TAS1R3	ENSG00000169962	TAS1R3	1	1266694	+
+GCG	ENSG00000115263	GCG	2	162999392	-
+GLP2R	ENSG00000065325	GLP2R	17	9725523	+
+TCF7L2	ENSG00000148737	TCF7L2	10	114710009	+
+```
+
+Notes: Missing value들은 . 으로 되어있습니다. TSS column에서 missing value는 -9로 coding 되어있습니다.
+
+
 ## Example
 
 `/example/gene_annotation/run_example_Ensembl_annotation.sh` 에 있는 예제를 참고하세요.
