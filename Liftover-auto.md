@@ -46,11 +46,12 @@ python3 /src/liftover_auto/liftover_auto.py --file <Liftover 수행할 파일> \
 `--build-to` : Genome build number after performing liftover. Choices = [19, 37, 38].
 
 - Input 파일과 관련된 **optional argument**입니다.  
-`--file-compression` : Specify compression type from the following ['zip', 'gzip', 'bz2', 'zstd', 'tar']. Default='infer'.  
+`--in-compression` : Specify compression type from the following ['zip', 'gzip', 'bz2', 'zstd', 'tar']. Default='infer'.  
 `--delim` : Delimiter used in the input file. Choices = ['tab', 'comma', 'whitespace']. Default = 'tab'.  
 `--snp-col` : Name of the SNP column in the input file. Default = 'SNP'.  
 `--chr-col` : Name of the chromosome column in the input file. Default = 'CHR'.  
 `--pos-col` : Name of the base position column in the input file. Default = 'POS'.
+`--infer-chr-pos` : Specify column name, data format, and separator to infer chr and pos from specified column. For example, column named 'variant' have variant name '2:179816990:C:T' where chromosome and position can be inferred as 2 and 179816990, respectively. Then, specify as follows: `--infer-chr-pos variant CHR:POS :`  
 
 - 중간 결과 파일들 관련된 **optional argument**입니다.  
 `--keep-initial-pos` : (flag) Specify to save both previous and lifted Chr and Pos columns. Default = False.  
@@ -63,6 +64,7 @@ python3 /src/liftover_auto/liftover_auto.py --file <Liftover 수행할 파일> \
 `--pos-col-new` : Specify new column name for base position in lifted file. Default='NA'.  
 `--outf` : Specify the name of the output file. Default = 'lifted.<file>'.  
 `--outd` : Specify the path to output directory. Default = Current working directory.  
+`--out-compression` : Specify compression type from the following ['zip', 'gzip', 'bz2', 'zstd', 'tar']. Default=None.  
 
 - Additional **optional arguments**.  
 `--verbose` : (flag) Summary 내용을 terminal에서 확인.  
