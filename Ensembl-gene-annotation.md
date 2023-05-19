@@ -41,6 +41,7 @@ python3 /src/gene_annotation/Ensembl_gene_annotation.py --file <Input file path>
 `--compression-in` : Specify compression type from the following ['zip', 'gzip', 'bz2', 'zstd', 'tar']. Default='infer'.  
 `--skip-rows` : Specify the number of first lines in the input file to skip. Default = 0.  
 `--genome-build`: Specify genome build. Choices = [37, 38]. Default=37.  
+`--gene-symbol-only`: (flag) Gene symbol만 mapping 하고 싶을 때, 사용하시면 됩니다.  
 
 `--outf`: Name of output file. Default = geneannot.<Input file name>  
 `--outd` : Directory where the output will be saved. Default = Current working directory.  
