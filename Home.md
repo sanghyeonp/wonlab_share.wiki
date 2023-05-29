@@ -6,6 +6,7 @@
 
 ## Mapping
 - [rsID mapping using ANNOVAR](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping-ANNOVAR)
+- [CHR, POS, ALT, REF mapping from rsID](https://github.com/sanghyeonp/wonlab_share/wiki/CHR-POS-REF-ALT-Mapping)
 - [NCBI Entrez gene ID to gene symbol mapping](https://github.com/sanghyeonp/wonlab_share/wiki/Entrez-gene-ID-to-gene-name)
 - [Ensembl gene annotation](https://github.com/sanghyeonp/wonlab_share/wiki/Ensembl-gene-annotation)
 
