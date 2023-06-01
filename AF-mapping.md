@@ -8,7 +8,7 @@ Allele frequency (AF)를 reference에서 mapping 할 수 있는 script 입니다
 
 Allele frequency는 input file에서 specify한 A1 column에 align되어 mapping 됩니다.
 
-Alternative allele, minor allele, and effect allele에 대해서 헷갈린다면 [여기](https://github.com/sanghyeonp/wonlab_share/blob/master/study_notes/GWAS/allele-terminology-and-hormonizing)를 참고해주세요!
+Alternative allele, minor allele, and effect allele에 대해서 헷갈린다면 [여기](https://github.com/sanghyeonp/wonlab_share/blob/master/study_notes/GWAS/allele-terminology-and-hormonizing.md)를 참고해주세요!
 
 현재 제한사항이 몇가지가 있습니다.  
 - MAF를 1000 Genome phase 3 에서 제공하는 것만 mapping이 가능하다는 점 --> 추후에 GNOMAD reference도 업데이트 예정.
