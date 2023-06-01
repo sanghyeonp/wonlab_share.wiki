@@ -5,11 +5,15 @@
 - [Neale lab UKB GWAS summary statistics reformat](https://github.com/sanghyeonp/wonlab_share/wiki/UKB-GWAS-Neale-lab)
 
 ## Mapping
+**SNP**
 - [rsID mapping using ANNOVAR](https://github.com/sanghyeonp/wonlab_share/wiki/rsID-mapping-ANNOVAR)
 - [CHR, POS, ALT, REF mapping from rsID](https://github.com/sanghyeonp/wonlab_share/wiki/CHR-POS-REF-ALT-Mapping)
+- [Allele frequency mapping](https://github.com/sanghyeonp/wonlab_share/wiki/AF-mapping)
+
+**Gene**
 - [NCBI Entrez gene ID to gene symbol mapping](https://github.com/sanghyeonp/wonlab_share/wiki/Entrez-gene-ID-to-gene-name)
 - [Ensembl gene annotation](https://github.com/sanghyeonp/wonlab_share/wiki/Ensembl-gene-annotation)
-- [Allele frequency mapping](https://github.com/sanghyeonp/wonlab_share/wiki/AF-mapping)
+
 
 ## Analyses
 - [Multiple comparisons correction](https://github.com/sanghyeonp/wonlab_share/wiki/Multiple-comparisons-correction)
