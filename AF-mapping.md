@@ -31,13 +31,13 @@ Alternative allele, minor allele, and effect allele에 대해서 헷갈린다면
 git clone https://github.com/sanghyeonp/wonlab_share.git
 ```
 
-2. `/src/map_af/map_af`를 이용하기.
+2. `/src/map_af/map_af.py`를 이용하기.
 ```
-python3 /src/map_af/map_af --file <Input file path> \
-                        --chr-col <Column name for chromosome> \
-                        --pos-col <Column name for base position> \
-                        --a1-col <Column name for effect allele> \
-                        --ancestry <Specify ancestry>
+python3 /src/map_af/map_af.py --file <Input file path> \
+                            --chr-col <Column name for chromosome> \
+                            --pos-col <Column name for base position> \
+                            --a1-col <Column name for effect allele> \
+                            --ancestry <Specify ancestry>
 ```
 &nbsp;
 
