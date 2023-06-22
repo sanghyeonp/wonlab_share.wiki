@@ -75,13 +75,17 @@ MAIN 탭에 `Enable Remote Access`와 `Prefer SRA Lite files with simplified bas
 
 ## Step 3.3. CACHE 탭 세팅
 
-여기에서는 dbGAP 데이터를 다운로드를 서버 어느 위치에 할 것인지 세팅하는 단계입니다.
+여기에서는 dbGAP 데이터를 다운로드를 받을 때 만들어지는 cache 파일을 어디에 저장할 것인지 세팅합니다.
 
-CACHE 탭으로 이동해서 `location of user-repository`를 선택해줍니다. 그러면 아래와 같은 창이 뜨는데..
+그래서 그냥 cache가 저장될 directory를 만들고, 그 위치를 입력해주면 되겠습니다.
+
+CACHE 탭으로 이동해서 `enable local file-caching`을 선택해줍니다.
+
+그리고 `location of user-repository`를 선택해줍니다. 그러면 아래와 같은 창이 뜨는데..
 
 ![Alt text](https://github.com/sanghyeonp/wonlab_share/raw/master/img/dbgap_download/sra_config_3.png "3")
 
-여기서 `Goto`를 선택해서 사전에 만들어둔 다운로드 데이터를 저장할 directory path를 복붙해주면 됩니다.
+여기서 `Goto`를 선택해서 사전에 만들어둔 cache 저장할 directory path를 복붙해주면 됩니다.
 
 그리고 `OK` 선택.
 
@@ -136,9 +140,6 @@ dbGAP에서 다운로드 할 파일을 선택해서 `*.krt` 라는 파일을 만
 예로 ngc 파일 이름이 `XX.ngc` 그리고 krt 파일 이름이 `cart1.krt` 라고 했을 때,
 
 ```
-# --prefetch-to-user-repo 는 앞서 Step 3.3. 에서 설정한 위치에 파일을 다운로드 하겠다는 명령어 입니다.
-$ ./sratoolkit.3.0.5-centos_linux64/bin/vdb-config --prefetch-to-user-repo
-
 # 아래 명령어로 다운로드 시작됩니다.
 $ ./sratoolkit.3.0.5-centos_linux64/bin/prefetch --ngc XX.ngc cart1.krt
 ```
@@ -150,3 +151,5 @@ $ ./sratoolkit.3.0.5-centos_linux64/bin/prefetch --ngc XX.ngc cart1.krt
 $ ./sratoolkit.3.0.5-centos_linux64/bin/prefetch --max-size 30g --ngc XX.ngc cart1.krt
 ```
 이런식으로 실행하면 되겠습니다.
+
+다운로드된 파일은 current working directory에 저장이 됩니다~
