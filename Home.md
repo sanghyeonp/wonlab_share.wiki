@@ -23,9 +23,10 @@
 ## FUMA
 - [FUMA result to table](https://github.com/sanghyeonp/wonlab_share/wiki/FUMA-result-to-table)
 
-## File transfer
+## File transfer/download
 - [SFTP multiple file download](https://github.com/sanghyeonp/wonlab_share/wiki/SFTP-multiple-file-download)
 - [FTP](https://github.com/sanghyeonp/wonlab_share/wiki/FTP)
+- [dbGAP download](https://github.com/sanghyeonp/wonlab_share/wiki/dbGAP-download)
 
 ## Tips
 - [Tips](https://github.com/sanghyeonp/wonlab_share/wiki/Tips)
