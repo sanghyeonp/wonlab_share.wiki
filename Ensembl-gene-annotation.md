@@ -6,6 +6,8 @@ GWAS downstream 분석을 하다가 보면은 (e.g., gene prioritization) gene�
 여기서 annotation이라 함은 gene의 transcription start site (TSS) 정보, gene의 strand information 등의 정보를 mapping하는 것을 의미합니다.  
 이 script로는 Ensembl gene ID로 정의 되어있는 gene들의 chromosome, TSS, strand, gene symbol information을 mapping할 수 있습니다.
 
+Single gene query mode가 있고, Ensembl ID list가 있는 파일을 만들어 여러 gene에 대한 annotation을 얻을 수 있습니다.
+
 ---
 
 ### **To-do**
@@ -32,18 +34,24 @@ python3 /src/gene_annotation/Ensembl_gene_annotation.py --file <Input file path>
 
 <ins>**아래는 현재 구현되어있는 arguments에 대한 설명입니다.**</ins>
 
-- 아래 arguments들은 필수 입니다.  
+**Single gene query mode**
+
+`--single-gene` : (flag) 하나의 gene에 대한 query 결과를 얻고 싶을 때 specify 하면 됩니다.  
+`--ensembl-id` : Query 하고자 하는 하나의 gene에 대한 Ensembl ID를 specify 하면 됩니다.
+
+**Multiple genes query mode**
+
 `--file` :  Path to the input file.  
 `--gene-id-col` :  Column name of Ensembl gene ID in the input file.  
 
-- 아래 arguments들은 optional 입니다.  
+아래 arguments들은 optional 입니다.  
 `--delim-in`: Delimiter of the input file. Default = "tab". Choices = ["tab", "comma", "whitespace", "formatted"]. Default = tab.  
 `--compression-in` : Specify compression type from the following ['zip', 'gzip', 'bz2', 'zstd', 'tar']. Default='infer'.  
 `--skip-rows` : Specify the number of first lines in the input file to skip. Default = 0.  
 `--genome-build`: Specify genome build. Choices = [37, 38]. Default=37.  
 `--gene-symbol-only`: (flag) Gene symbol만 mapping 하고 싶을 때, 사용하시면 됩니다.  
 
-`--outf`: Name of output file. Default = geneannot.<Input file name>  
+`--outf`: Name of output file. Default = geneannot.\<Input file name>  
 `--outd` : Directory where the output will be saved. Default = Current working directory.  
 `--delim-out` : Delimiter of the output file. Default = "NA", then identical delimiter as the input file. Choices = ["tab", "comma", "whitespace", "formatted"].  
 
