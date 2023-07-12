@@ -3,6 +3,7 @@
 ## GWAS summary statistics preparation
 - [Liftover auto](https://github.com/sanghyeonp/wonlab_share/wiki/Liftover-auto)
 - [Neale lab UKB GWAS summary statistics reformat](https://github.com/sanghyeonp/wonlab_share/wiki/UKB-GWAS-Neale-lab)
+- [VCF to table](https://github.com/sanghyeonp/wonlab_share/wiki/VCF-to-table)
 
 ## Mapping
 **SNP**
