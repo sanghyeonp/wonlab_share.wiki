@@ -228,7 +228,7 @@ python3 /data1/sanghyeon/tutorials/PoPs_tut/pops/pops.py \
 
 ```
 
-# Result interpretation
+# Step 3: Result interpretation
 
 참고: https://github.com/FinucaneLab/pops/issues/4
 
@@ -248,7 +248,7 @@ Lead SNP에 대한 정보가 있는 파일이 있다면, 해당 파일과 `*.pre
 
 Mapping 할 수 있는 script는 아래 path에 만들어 놓음.
 
-Mapping script: `/data1/sanghyeon/wonlab_contribute/combined/src/pops_result/parse_pops_result.py`
+Mapping script: `/data1/sanghyeon/wonlab_contribute/combined/src/parse_pops_out/parse_pops_result.py`
 
 Input 파일로는 PoPS 결과가 들어있는 directory path와 lead SNP 정보가 있는 파일 path를 specify 해야함.
 
@@ -258,7 +258,7 @@ Lead SNP 정보가 들어있는 파일은 필수로 SNP, Chromosome, 그리고 P
 
 *Script 이름:* `09_parse_pops_result_example_feature.sh` 
 ```
-src=/data1/sanghyeon/wonlab_contribute/combined/src/pops_result/parse_pops_result.py
+src=/data1/sanghyeon/wonlab_contribute/combined/src/parse_pops_out/parse_pops_result.py
 
 dir_pops_result=./out_example_feature
 
@@ -285,7 +285,7 @@ python3 ${src} --dir-pops-out ${dir_pops_result} \
 
 *Script 이름:* `10_parse_pops_result_full_feature.sh` 
 ```
-src=/data1/sanghyeon/wonlab_contribute/combined/src/pops_result/parse_pops_result.py
+src=/data1/sanghyeon/wonlab_contribute/combined/src/parse_pops_out/parse_pops_result.py
 
 dir_pops_result=./out_full_feature
 
