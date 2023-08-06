@@ -275,8 +275,8 @@ python3 ${src} --dir-pops-out ${dir_pops_result} \
                 --file-leadsnp ${file_leadsnp} \
                 --delim-in ${delim} \
                 --snp-col ${snp_col} \
-                --chr_col ${chr_col} \
-                --pos_col ${pos_col} \
+                --chr-col ${chr_col} \
+                --pos-col ${pos_col} \
                 --window ${window} \
                 --out-prefix ${outf}
 ```
@@ -302,8 +302,8 @@ python3 ${src} --dir-pops-out ${dir_pops_result} \
                 --file-leadsnp ${file_leadsnp} \
                 --delim-in ${delim} \
                 --snp-col ${snp_col} \
-                --chr_col ${chr_col} \
-                --pos_col ${pos_col} \
+                --chr-col ${chr_col} \
+                --pos-col ${pos_col} \
                 --window ${window} \
                 --out-prefix ${outf}
 ```
