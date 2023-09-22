@@ -1,5 +1,8 @@
 <img src="https://img.shields.io/badge/Python-276DC3?for-the-badge&logo=python&logoColor=white"/>
 
+- src 업데이트 있음. --> --infer-col 변경. --> wiki 업데이트 하기.
+
+
 ---
 
 GWAS summary statistics를 다루다 보면 SNP의 chromosome, base position, reference allele, alternative allele에 대한 정보는 있지만 rsID가 없는 경우가 흔히 있습니다.  
