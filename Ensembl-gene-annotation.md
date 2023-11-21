@@ -1,7 +1,9 @@
 <img src="https://img.shields.io/badge/Python-276DC3?for-the-badge&logo=python&logoColor=white"/>
 
 ---
-(2023.11.21) BioMart R package를 사용하세요!!!
+
+**(2023.11.21) BioMart R package를 사용하세요!!!**
+
 ---
 
 GWAS downstream 분석을 하다가 보면은 (e.g., gene prioritization) gene에 대한 annotation이 필요할 때가 있습니다.  
