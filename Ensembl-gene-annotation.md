@@ -1,6 +1,8 @@
 <img src="https://img.shields.io/badge/Python-276DC3?for-the-badge&logo=python&logoColor=white"/>
 
 ---
+(2023.11.21) BioMart R package를 사용하세요!!!
+---
 
 GWAS downstream 분석을 하다가 보면은 (e.g., gene prioritization) gene에 대한 annotation이 필요할 때가 있습니다.  
 여기서 annotation이라 함은 gene의 transcription start site (TSS) 정보, gene의 strand information 등의 정보를 mapping하는 것을 의미합니다.  
