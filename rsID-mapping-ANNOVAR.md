@@ -1,5 +1,13 @@
 <img src="https://img.shields.io/badge/Python-276DC3?for-the-badge&logo=python&logoColor=white"/>
 
+# THIS IS DEPRECATED. DO NOT USE. (AS OF 2023.12.14)
+
+- rsID annotation 외에 gene annotation까지 진행해서 너무 오래 걸린다는 단점.
+
+- R script로 간소화 가능.
+
+---
+
 - src 업데이트 있음. --> --infer-col 변경. --> wiki 업데이트 하기.
 
 

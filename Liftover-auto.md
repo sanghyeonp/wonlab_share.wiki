@@ -12,7 +12,13 @@ Build에 따라 SNP position이 달라지게 되기 때문에 분석에 사용�
 Liftover를 사용하기 전에 따로 *bed*파일을 만들고, 또 Liftover가 끝난 후, SNP matching을 해주어야 하는데, 이러한 부분들을 자동화 해보았습니다.  
 
 
----
+# Release v1.1.0
+
+새로 작성.
+
+
+# Release v1.0.0
+
 
 ### **To-do**
 - Argument들 log에 저장되게.
