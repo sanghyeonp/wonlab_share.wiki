@@ -14,14 +14,14 @@ NCBI SRA toolkit에 대한 설명: https://github.com/ncbi/sra-tools/wiki
 저희 서버는 CentOS 기반이니, CentOS 용으로 다운로드를 해줍니다.
 
 ```
-$ wget https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-centos_linux64.tar.gz
+wget https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-centos_linux64.tar.gz
 ```
 
 # Step 2. NCBI SRA toolkit unzip 및 테스트 해보기
 
 먼저 아래 명령어로 다운로드 받은 파일을 unzip 해줍니다.
 ```
-$ tar -xvf sratoolkit.current-centos_linux64.tar.gz
+tar -xvf sratoolkit.current-centos_linux64.tar.gz
 ```
 
 그러면 `sratoolkit.3.0.5-centos_linux64` directory가 만들어지는데, 해당 directory내의 `bin` directory에 모든 필요한 명령어가 있습니다.
@@ -31,8 +31,13 @@ $ tar -xvf sratoolkit.current-centos_linux64.tar.gz
 unzip을 했으면 test를 해봅니다.
 
 ```
-$ ./sratoolkit.3.0.5-centos_linux64/bin/fastq-dump --stdout -X 2 SRR390728
+# ./sratoolkit.3.0.5-centos_linux64/bin/fastq-dump --stdout -X 2 SRR390728
+
+# 2023.12.19에 다운로드 받았을 때, fastq-dump는 없고 fastq-dump.3가 있어서, 이걸 사용해야 할 듯 합니다.
+./sratoolkit.3.0.5-centos_linux64/bin/fastq-dump.3 --stdout -X 2 SRR390728
 ```
+
+
 
 위 command를 실행하였을 때, 아래와 같이 output이 나오면 성공.
 ```
@@ -56,7 +61,7 @@ AAGTAGGTCTCGTCTGTGTTTTCTACGAGCTTGTGTTCCAGCTGACCCACTCCCTGGGTGGGGGGACTGGGT
 아래 명령어를 이용해 configuration setting 화면을 엽니다.
 
 ```
-$ ./sratoolkit.3.0.5-centos_linux64/bin/vdb-config -i
+./sratoolkit.3.0.5-centos_linux64/bin/vdb-config -i
 ```
 
 그러면 아래와 같은 화면이 terminal에 나타날거에요.
@@ -141,14 +146,14 @@ dbGAP에서 다운로드 할 파일을 선택해서 `*.krt` 라는 파일을 만
 
 ```
 # 아래 명령어로 다운로드 시작됩니다.
-$ ./sratoolkit.3.0.5-centos_linux64/bin/prefetch --ngc XX.ngc cart1.krt
+./sratoolkit.3.0.5-centos_linux64/bin/prefetch --ngc XX.ngc cart1.krt
 ```
 
 만약 Step 5. 에서 cart에 담은 파일들이 20Gb가 넘는다면, 아래와 같이 따로 `--max-size`를 설정해주어야합니다. (default는 20Gb 입니다.)
 
 그래서 만약 cart에 담은게 25Gb 이면,
 ```
-$ ./sratoolkit.3.0.5-centos_linux64/bin/prefetch --max-size 30g --ngc XX.ngc cart1.krt
+./sratoolkit.3.0.5-centos_linux64/bin/prefetch --max-size 30g --ngc XX.ngc cart1.krt
 ```
 이런식으로 실행하면 되겠습니다.
 
