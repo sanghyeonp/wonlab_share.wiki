@@ -31,10 +31,7 @@ tar -xvf sratoolkit.current-centos_linux64.tar.gz
 unzip을 했으면 test를 해봅니다.
 
 ```
-# ./sratoolkit.3.0.5-centos_linux64/bin/fastq-dump --stdout -X 2 SRR390728
-
-# 2023.12.19에 다운로드 받았을 때, fastq-dump는 없고 fastq-dump.3가 있어서, 이걸 사용해야 할 듯 합니다.
-./sratoolkit.3.0.5-centos_linux64/bin/fastq-dump.3 --stdout -X 2 SRR390728
+sratoolkit.3.0.5-centos_linux64/bin/fastq-dump --stdout -X 2 SRR390728
 ```
 
 
@@ -61,7 +58,7 @@ AAGTAGGTCTCGTCTGTGTTTTCTACGAGCTTGTGTTCCAGCTGACCCACTCCCTGGGTGGGGGGACTGGGT
 아래 명령어를 이용해 configuration setting 화면을 엽니다.
 
 ```
-./sratoolkit.3.0.5-centos_linux64/bin/vdb-config -i
+sratoolkit.3.0.5-centos_linux64/bin/vdb-config -i
 ```
 
 그러면 아래와 같은 화면이 terminal에 나타날거에요.
@@ -146,14 +143,14 @@ dbGAP에서 다운로드 할 파일을 선택해서 `*.krt` 라는 파일을 만
 
 ```
 # 아래 명령어로 다운로드 시작됩니다.
-./sratoolkit.3.0.5-centos_linux64/bin/prefetch --ngc XX.ngc cart1.krt
+sratoolkit.3.0.5-centos_linux64/bin/prefetch --ngc XX.ngc cart1.krt
 ```
 
 만약 Step 5. 에서 cart에 담은 파일들이 20Gb가 넘는다면, 아래와 같이 따로 `--max-size`를 설정해주어야합니다. (default는 20Gb 입니다.)
 
 그래서 만약 cart에 담은게 25Gb 이면,
 ```
-./sratoolkit.3.0.5-centos_linux64/bin/prefetch --max-size 30g --ngc XX.ngc cart1.krt
+sratoolkit.3.0.5-centos_linux64/bin/prefetch --max-size 30g --ngc XX.ngc cart1.krt
 ```
 이런식으로 실행하면 되겠습니다.
 
