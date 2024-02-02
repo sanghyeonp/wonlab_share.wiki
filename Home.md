@@ -24,6 +24,7 @@
 - [Multiple comparisons correction](https://github.com/sanghyeonp/wonlab_share/wiki/Multiple-comparisons-correction)
 - [Cohen's kappa test](https://github.com/sanghyeonp/wonlab_share/wiki/Cohen's-Kappa-test)
 - [Linkage disequilibrium (R2) computation in batch](https://github.com/sanghyeonp/wonlab_share/wiki/SNP-in-LD-batch)
+- [SNP independence determination](https://github.com/sanghyeonp/wonlab_share/wiki/SNP-independence)
 
 ## FUMA
 - [FUMA result to table](https://github.com/sanghyeonp/wonlab_share/wiki/FUMA-result-to-table)
