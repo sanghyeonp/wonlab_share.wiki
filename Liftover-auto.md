@@ -1,6 +1,9 @@
 <img src="https://img.shields.io/badge/Python-276DC3?for-the-badge&logo=python&logoColor=white"/>
 
 ---
+# 2024.02.12: 업데이트 예정입니다!
+
+---
 
 Genomic data는 reference genome build에 따라서 genomic position이 달라지게 됩니다.
 

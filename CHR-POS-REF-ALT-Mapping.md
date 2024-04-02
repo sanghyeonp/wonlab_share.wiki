@@ -1,6 +1,9 @@
 <img src="https://img.shields.io/badge/Python-276DC3?for-the-badge&logo=python&logoColor=white"/>
 
 ---
+# - 2024.02.12: 업데이트 예정입니다!
+
+---
 
 GWAS summary statistics를 다루다보면 rsID만 있고, 해당 rsID의 position 정보 (chromosome [CHR], base position [POS], reference allele [REF], and alternative allele [ALT])는 없는 경우가 있어, 해당 정보들을 mapping 할 수 있는 script 입니다.
 

@@ -1,6 +1,9 @@
 <img src="https://img.shields.io/badge/Python-276DC3?for-the-badge&logo=python&logoColor=white"/>
 
 ---
+# - 2024.02.12: 업데이트 예정입니다.
+
+---
 
 Allele frequency (AF)를 reference에서 mapping 할 수 있는 script 입니다.
 
