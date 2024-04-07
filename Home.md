@@ -1,6 +1,4 @@
 
-# Ready to roll
-
 ## Tutorial
 - [PoPS](https://github.com/sanghyeonp/wonlab_share/wiki/PoPS-tutorial)
 
@@ -33,6 +31,10 @@
 - [SFTP multiple file download](https://github.com/sanghyeonp/wonlab_share/wiki/SFTP-multiple-file-download)
 - [FTP](https://github.com/sanghyeonp/wonlab_share/wiki/FTP)
 - [dbGAP download](https://github.com/sanghyeonp/wonlab_share/wiki/dbGAP-download)
+
+## Plot
+- [Regional plot](https://github.com/sanghyeonp/wonlab_share/wiki/Regional-plots-locsuszoomr.md)
+- [Web-based LocusZoom input generator](https://github.com/sanghyeonp/wonlab_share/wiki/LocusZoom-tabix-generation.md)
 
 ## Tips
 - [Tips](https://github.com/sanghyeonp/wonlab_share/wiki/Tips)

@@ -1,10 +1,9 @@
-<img src="https://img.shields.io/badge/Python-276DC3?for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/R-276DC3?for-the-badge&logo=r&logoColor=white"/>
 
----
-# 2024.02.12: 업데이트 예정입니다!
+## Updates
+- 2024.04.07: LiftOver now in R
 
----
-
+## Description
 Genomic data는 reference genome build에 따라서 genomic position이 달라지게 됩니다.
 
 ![Alt text](https://github.com/sanghyeonp/wonlab_share/raw/master/img/genome_build.png "Reference genome build")  
@@ -14,84 +13,60 @@ Build에 따라 SNP position이 달라지게 되기 때문에 분석에 사용�
 본 repository는 Liftover (Kuhn, 2013)라는 tool을 사용하여 하나의 genome build에서 다른 genome build로 SNP position을 변경하는 script입니다.  
 Liftover를 사용하기 전에 따로 *bed*파일을 만들고, 또 Liftover가 끝난 후, SNP matching을 해주어야 하는데, 이러한 부분들을 자동화 해보았습니다.  
 
-
-# Release v1.1.0
-
-새로 작성.
+## To-do
 
 
-# Release v1.0.0
+## General use
 
-
-### **To-do**
-- Argument들 log에 저장되게.
-- Output 결과 설명
-- Intermediate 결과 설명
-
-### **Version control**
-*Version 1:*
-- Liftover performed with input file without any modification.
-
----
-
-## How to use?
-1. `git clone`을 활용해 관련 script를 다운로드 하기.
 ```
-git clone https://github.com/sanghyeonp/wonlab_share.git
+Required packages
+- 
+
 ```
 
-2. `/src/liftover_auto/liftover_auto.py`를 이용하여 Liftover 진행.
 ```
-python3 /src/liftover_auto/liftover_auto.py --file <Liftover 수행할 파일> \
-                        --build-from <기존 genome build 번호> \
-                        --build-to <Lift 할 genome build 번호>
+Rscript /src/liftover_auto/liftover_auto.R \
+    --file-in <input file> \
+    --delim whitespace \
+    --snp-col SNP \
+    --chr-col CHR \
+    --pos-col POS \
+    --build-from 37 \
+    --build-to 38
 ```
 
-<ins>**아래는 현재 구현되어있는 arguments에 대한 설명입니다.**</ins>
-
-- 필수 arguments는 아래와 같습니다.  
-`--file` : Path to the input file being lifted over.  
-`--build-from` : Genome build number initial. Choices = [18, 37, 38].  
-`--build-to` : Genome build number after performing liftover. Choices = [19, 37, 38].
-
-- Input 파일과 관련된 **optional argument**입니다.  
-`--in-compression` : Specify compression type from the following ['zip', 'gzip', 'bz2', 'zstd', 'tar']. Default='infer'.  
-`--delim` : Delimiter used in the input file. Choices = ['tab', 'comma', 'whitespace']. Default = 'tab'.  
-`--snp-col` : Name of the SNP column in the input file. Default = 'SNP'.  
-`--chr-col` : Name of the chromosome column in the input file. Default = 'CHR'.  
-`--pos-col` : Name of the base position column in the input file. Default = 'POS'.
-`--infer-chr-pos` : Specify column name, data format, and separator to infer chr and pos from specified column. For example, column named 'variant' have variant name '2:179816990:C:T' where chromosome and position can be inferred as 2 and 179816990, respectively. Then, specify as follows: `--infer-chr-pos variant CHR:POS :`  
-
-- 중간 결과 파일들 관련된 **optional argument**입니다.  
-`--keep-initial-pos` : (flag) Specify to save both previous and lifted Chr and Pos columns. Default = False.  
-`--keep-intermediate` : (flag) Specify to keep the intermediate files generated; <>.bed, <>.liftover.lifted, and <>.liftover.unlifted. Default = False.  
-`--unlifted-snplist` : (flag) Specify to save the SNP list that has been unlifed. <>.unlifted.snplist. Default = False.  
-`--keep-unlifted` : (flag) Specify to retain unlifted SNPs with their base position value as -9. Default = False.  
-
-- 최종 결과 파일들 관련된 **optional argument**입니다.  
-`--chr-col-new` : Specify new column name for chromosome in lifted file. Default='NA'.  
-`--pos-col-new` : Specify new column name for base position in lifted file. Default='NA'.  
-`--outf` : Specify the name of the output file. Default = 'lifted.<file>'.  
-`--outd` : Specify the path to output directory. Default = Current working directory.  
-`--out-compression` : Specify compression type from the following ['zip', 'gzip', 'bz2', 'zstd', 'tar']. Default=None.  
-
-- Additional **optional arguments**.  
-`--verbose` : (flag) Summary 내용을 terminal에서 확인.  
-
----
-
-## Example
-
-`/example/liftover_auto/` 에 있는 예제를 참고하세요.
-
-GWAS Catalog에 report된 SNP들은 GRCh38로 coding이 되어있는데, 이걸 GRCh37로 바꾸는 예제를 만들어보았습니다.
+## Important notes
 
 
----
-## Contributors
-- 김범수 : 처음에 Liftover 사용법 설명해주셨습니다.
+## Input
+\<input file\>: Any file with the following three neccessary columns.
 
----
+- Unique variant identifier: variant identifier (any unique name for the variant)
+- Chromosome: chromosome number
+- Position: variant base position
 
-## Reference
-1. Kuhn, R. M., Haussler, D., & Kent, W. J. (2013). The UCSC genome browser and associated tools. Briefings in Bioinformatics, 14(2), 144–161. https://doi.org/10.1093/bib/bbs038
+```
+SNP CHR POS
+chr1:4234 1 4234
+chr2:4223 2 4223
+chr2:5738471 2 5738471
+```
+
+## Arguments
+**Compulsory**  
+- `--file-in`: [character] Input file path.
+- `--delim`: [character] Delimiter of the input file. Choices = tab, whitespace, comma.
+- `--snp-col`: [character] Variant identifier column in the input file.
+- `--chr-col`: [character] Chromosome column in the input file.
+- `--pos-col`: [character] Base position column in the input file.
+- `--build-from`: [integer] Genome build of the input file. Choices = 36, 37, 38.
+- `--build-to`: [integer] Genome build of the output file. Choices = 37, 38.
+
+**Optional**  
+- `--out-pref`: [character] Output file prefix. Default = file name of hte input file.
+- `--out-dir`: [character] Output directory. Default = current working directory.
+- `--thread`: [integer] Number of threads to use.
+- `--do-not-save-lifted-merged`: [flag] Specify to avoid merging and saving the lifted information to the input file. Default = FALSE.
+- `--save-mapping-file`: [flag] Specify to save the mapping file. Default = FALSE.
+
+## Output
